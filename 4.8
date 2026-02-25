@@ -1,0 +1,48 @@
+-- Mason Ford
+SELECT a.department_name,
+       b.first_name,
+       b.last_name
+FROM L_DEPARTMENTS a,
+     L_EMPLOYEES b
+WHERE a.dept_code = b.dept_code;
+-- Mason Ford
+SELECT a.department_name,
+       b.first_name,
+       b.last_name
+FROM L_DEPARTMENTS a
+LEFT OUTER JOIN L_EMPLOYEES b
+   ON a.dept_code = b.dept_code;
+   -- Mason Ford
+SELECT a.department_name,
+       b.first_name,
+       b.last_name
+FROM L_EMPLOYEES b,
+     L_DEPARTMENTS a
+WHERE a.dept_code = b.dept_code;
+-- Mason Ford
+SELECT a.department_name,
+       b.first_name,
+       b.last_name
+FROM L_EMPLOYEES b
+RIGHT OUTER JOIN L_DEPARTMENTS a
+   ON a.dept_code = b.dept_code;
+   -- Mason Ford
+SELECT a.department_name,
+       b.first_name,
+       b.last_name
+FROM L_DEPARTMENTS a,
+     sec1405_employees b
+WHERE a.dept_code = b.dept_code;
+-- Mason Ford
+SELECT a.department_name,
+       b.first_name,
+       b.last_name
+FROM L_DEPARTMENTS a
+FULL OUTER JOIN sec1405_employees b
+   ON a.dept_code = b.dept_code;
+   -- Mason Ford
+SELECT *
+FROM L_DEPARTMENTS
+UNION
+SELECT *
+FROM sec1407_departments;
